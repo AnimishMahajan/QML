@@ -1,0 +1,14 @@
+== b0 exit 0
+TEST b0 s0: R@1 0.8107 mAP 0.4623 mAP@R 0.2956 macroF1(1nn) 0.7710
+== triplet exit 0
+TEST triplet s0: R@1 0.8325 mAP 0.7472 mAP@R 0.6247 macroF1(1nn) 0.7888
+{"epoch": 1, "time_s": 13.4, "valid_frac": 1.0, "loss": 0.2052191138267517, "val_mAP": 0.7698550820350647, "val_R1": 0.8616504669189453, "val_mAPR": 0.6495820879936218}
+== softmax exit 0
+TEST softmax s0: R@1 0.8422 mAP 0.8256 mAP@R 0.7298 macroF1(1nn) 0.7929
+{"epoch": 1, "time_s": 13.1, "loss": 1.4058571696281432, "val_mAP": 0.8327937722206116, "val_R1": 0.8640776872634888, "val_mAPR": 0.7361263036727905}
+== qtriplet exit 0
+TEST qtriplet s0: R@1 0.6335 mAP 0.4085 mAP@R 0.2640 macroF1(1nn) 0.5453
+{"epoch": 1, "time_s": 18.2, "valid_frac": 1.0, "loss": 0.3883159026503563, "val_mAP": 0.41785022616386414, "val_R1": 0.6359223127365112, "val_mAPR": 0.2715948224067688, "enc_angle_std": 1.908308744430542, "enc_z_std_mean": 0.4933314323425293, "enc_z_mean_abs": 0.42048659920692444, "enc_pairwise_fidelity_mean": 0.03954670950770378}
+== aqpm exit 0
+TEST aqpm s0: R@1 0.7573 mAP 0.6408 mAP@R 0.5390 macroF1(1nn) 0.7094
+{"epoch": 1, "time_s": 17.0, "l_aqpm": 0.09479146301746369, "l_compact": 0.7989795446395874, "l_sep": 0.0006175586779136211, "r_mean": 0.5294681310653686, "r_std": 0.019903294555842877, "margin_mean": 0.11962583214044571, "loss": 0.4945987805724144, "val_mAP": 0.6421889662742615, "val_R1": 0.7536407709121704, "val_mAPR": 0.5384320020675659, "enc_angle_std": 2.0538876056671143, "enc_z_std_mean": 0.

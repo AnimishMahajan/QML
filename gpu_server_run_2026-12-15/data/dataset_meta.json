@@ -1,0 +1,73 @@
+{
+ "source_zip": "/home/unnati/qdml/raw/substation.zip",
+ "n_frames": 3632,
+ "n_crops": 4114,
+ "frames_with_crops": 3631,
+ "skipped": {
+  "tiny_box": 1
+ },
+ "classes": {
+  "blurred_meter_dial": 0,
+  "damaged_meter_housing": 1,
+  "silica_gel_discoloration": 2,
+  "fractured_silica_gel_body": 3,
+  "damaged_cover_plate": 4,
+  "abnormal_meter_reading": 5
+ },
+ "codes": {
+  "bj_bpmh": "blurred_meter_dial",
+  "bj_wkps": "damaged_meter_housing",
+  "hxq_gjbs": "silica_gel_discoloration",
+  "hxq_gjtps": "fractured_silica_gel_body",
+  "gbps": "damaged_cover_plate",
+  "bjdsyc": "abnormal_meter_reading"
+ },
+ "context": 0.15,
+ "min_box": 24,
+ "save_size": 384,
+ "ham": 12,
+ "seed": 20261215,
+ "n_groups": 2814,
+ "near_dup_pairs": 1192,
+ "frames_in_multi_frame_groups": 1395,
+ "largest_group_frames": 12,
+ "per_split_class": {
+  "abnormal_meter_reading": {
+   "test": 90,
+   "train": 531,
+   "val": 168
+  },
+  "blurred_meter_dial": {
+   "test": 72,
+   "train": 634,
+   "val": 163
+  },
+  "damaged_cover_plate": {
+   "test": 65,
+   "train": 458,
+   "val": 131
+  },
+  "damaged_meter_housing": {
+   "test": 54,
+   "train": 365,
+   "val": 104
+  },
+  "fractured_silica_gel_body": {
+   "test": 19,
+   "train": 59,
+   "val": 28
+  },
+  "silica_gel_discoloration": {
+   "test": 112,
+   "train": 831,
+   "val": 230
+  }
+ },
+ "split_ratio": {
+  "train": 0.7,
+  "val": 0.2,
+  "test": 0.1
+ },
+ "distinct_source_resolutions": 1115,
+ "frac_boxes_under_2pct_of_frame": 0.20807000486144872
+}

@@ -1,0 +1,82 @@
+03:01:34 worker 1 gpu 1 START main_b0_s0
+03:01:34 worker 3 gpu 1 START main_triplet_s0
+03:01:34 worker 2 gpu 0 START main_softmax_s0
+03:01:34 worker 0 gpu 0 START main_qtriplet_s0
+03:02:28 worker 1 gpu 1 END main_b0_s0 rc=0 TEST b0 s0: R@1 0.8107 mAP 0.4623 mAP@R 0.2956 macroF1(1nn) 0.7710
+03:02:28 worker 1 gpu 1 START main_aqpm_s0
+03:08:13 worker 2 gpu 0 END main_softmax_s0 rc=0 TEST softmax s0: R@1 0.8908 mAP 0.9177 mAP@R 0.8893 macroF1(1nn) 0.8371
+03:08:13 worker 2 gpu 0 START main_b0_s1
+03:08:27 worker 3 gpu 1 END main_triplet_s0 rc=0 TEST triplet s0: R@1 0.9078 mAP 0.9331 mAP@R 0.9088 macroF1(1nn) 0.8639
+03:08:27 worker 3 gpu 1 START main_triplet_s1
+03:09:12 worker 2 gpu 0 END main_b0_s1 rc=0 TEST b0 s1: R@1 0.8301 mAP 0.4821 mAP@R 0.3177 macroF1(1nn) 0.7795
+03:09:12 worker 2 gpu 0 START main_softmax_s1
+03:11:05 worker 0 gpu 0 END main_qtriplet_s0 rc=0 TEST qtriplet s0: R@1 0.5971 mAP 0.3428 mAP@R 0.1875 macroF1(1nn) 0.5123
+03:11:05 worker 0 gpu 0 START main_qtriplet_s1
+03:13:02 worker 1 gpu 1 END main_aqpm_s0 rc=0 TEST aqpm s0: R@1 0.9078 mAP 0.9312 mAP@R 0.9069 macroF1(1nn) 0.8696
+03:13:02 worker 1 gpu 1 START main_aqpm_s1
+03:15:02 worker 3 gpu 1 END main_triplet_s1 rc=0 TEST triplet s1: R@1 0.9126 mAP 0.9275 mAP@R 0.9042 macroF1(1nn) 0.8798
+03:15:02 worker 3 gpu 1 START main_b0_s2
+03:15:30 worker 2 gpu 0 END main_softmax_s1 rc=0 TEST softmax s1: R@1 0.9078 mAP 0.9320 mAP@R 0.9103 macroF1(1nn) 0.8597
+03:15:30 worker 2 gpu 0 START main_triplet_s2
+03:16:06 worker 3 gpu 1 END main_b0_s2 rc=0 TEST b0 s2: R@1 0.8083 mAP 0.4499 mAP@R 0.2872 macroF1(1nn) 0.7562
+03:16:06 worker 3 gpu 1 START main_softmax_s2
+03:20:38 worker 0 gpu 0 END main_qtriplet_s1 rc=0 TEST qtriplet s1: R@1 0.6602 mAP 0.4176 mAP@R 0.2756 macroF1(1nn) 0.5813
+03:20:38 worker 0 gpu 0 START main_qtriplet_s2
+03:21:44 worker 2 gpu 0 END main_triplet_s2 rc=0 TEST triplet s2: R@1 0.8956 mAP 0.9146 mAP@R 0.8837 macroF1(1nn) 0.8696
+03:21:44 worker 2 gpu 0 START main_aqpm_s2
+03:22:13 worker 3 gpu 1 END main_softmax_s2 rc=0 TEST softmax s2: R@1 0.8981 mAP 0.9270 mAP@R 0.9016 macroF1(1nn) 0.8659
+03:22:13 worker 3 gpu 1 START abl_aqpm_marginbrief_s0
+03:24:47 worker 1 gpu 1 END main_aqpm_s1 rc=0 TEST aqpm s1: R@1 0.9029 mAP 0.9205 mAP@R 0.8965 macroF1(1nn) 0.8511
+03:24:47 worker 1 gpu 1 START abl_aqpm_marginfixed_s0
+03:29:55 worker 0 gpu 0 END main_qtriplet_s2 rc=0 TEST qtriplet s2: R@1 0.7184 mAP 0.4285 mAP@R 0.2895 macroF1(1nn) 0.6807
+03:29:55 worker 0 gpu 0 START abl_aqpm_q4_s0
+03:32:33 worker 2 gpu 0 END main_aqpm_s2 rc=0 TEST aqpm s2: R@1 0.8956 mAP 0.9086 mAP@R 0.8779 macroF1(1nn) 0.8596
+03:32:33 worker 2 gpu 0 START abl_aqpm_q8_s0
+03:32:51 worker 3 gpu 1 END abl_aqpm_marginbrief_s0 rc=0 TEST aqpm s0: R@1 0.9053 mAP 0.9250 mAP@R 0.8973 macroF1(1nn) 0.8587
+03:32:51 worker 3 gpu 1 START abl_aqpm_L1_s0
+03:35:31 worker 1 gpu 1 END abl_aqpm_marginfixed_s0 rc=0 TEST aqpm s0: R@1 0.8932 mAP 0.9157 mAP@R 0.8851 macroF1(1nn) 0.8611
+03:35:31 worker 1 gpu 1 START abl_aqpm_L3_s0
+03:40:18 worker 0 gpu 0 END abl_aqpm_q4_s0 rc=0 TEST aqpm s0: R@1 0.9005 mAP 0.9202 mAP@R 0.8907 macroF1(1nn) 0.8656
+03:40:18 worker 0 gpu 0 START abl_aqpm_entangleonce_s0
+03:42:34 worker 3 gpu 1 END abl_aqpm_L1_s0 rc=0 TEST aqpm s0: R@1 0.8811 mAP 0.9060 mAP@R 0.8756 macroF1(1nn) 0.8152
+03:42:34 worker 3 gpu 1 START abl_qtriplet_q8_s0
+03:43:55 worker 2 gpu 0 END abl_aqpm_q8_s0 rc=0 TEST aqpm s0: R@1 0.8835 mAP 0.9152 mAP@R 0.8808 macroF1(1nn) 0.8314
+03:43:56 worker 2 gpu 0 START abl_aqpm_marginbrief_s1
+03:47:17 worker 1 gpu 1 END abl_aqpm_L3_s0 rc=0 TEST aqpm s0: R@1 0.8932 mAP 0.9062 mAP@R 0.8782 macroF1(1nn) 0.8233
+03:47:17 worker 1 gpu 1 START abl_aqpm_marginfixed_s1
+03:51:23 worker 0 gpu 0 END abl_aqpm_entangleonce_s0 rc=0 TEST aqpm s0: R@1 0.8689 mAP 0.9062 mAP@R 0.8676 macroF1(1nn) 0.7901
+03:51:23 worker 0 gpu 0 START abl_aqpm_q4_s1
+03:52:35 worker 3 gpu 1 END abl_qtriplet_q8_s0 rc=0 TEST qtriplet s0: R@1 0.6117 mAP 0.3860 mAP@R 0.2384 macroF1(1nn) 0.5493
+03:52:35 worker 3 gpu 1 START abl_aqpm_q8_s1
+03:54:31 worker 2 gpu 0 END abl_aqpm_marginbrief_s1 rc=0 TEST aqpm s1: R@1 0.8956 mAP 0.9242 mAP@R 0.9027 macroF1(1nn) 0.8509
+03:54:31 worker 2 gpu 0 START abl_aqpm_L1_s1
+03:58:08 worker 1 gpu 1 END abl_aqpm_marginfixed_s1 rc=0 TEST aqpm s1: R@1 0.8786 mAP 0.9076 mAP@R 0.8748 macroF1(1nn) 0.8238
+03:58:08 worker 1 gpu 1 START abl_aqpm_L3_s1
+04:01:43 worker 0 gpu 0 END abl_aqpm_q4_s1 rc=0 TEST aqpm s1: R@1 0.9005 mAP 0.9184 mAP@R 0.8894 macroF1(1nn) 0.8561
+04:01:43 worker 0 gpu 0 START abl_aqpm_entangleonce_s1
+04:04:03 worker 3 gpu 1 END abl_aqpm_q8_s1 rc=0 TEST aqpm s1: R@1 0.9126 mAP 0.9266 mAP@R 0.8959 macroF1(1nn) 0.8796
+04:04:03 worker 3 gpu 1 START abl_qtriplet_q8_s1
+04:04:25 worker 2 gpu 0 END abl_aqpm_L1_s1 rc=0 TEST aqpm s1: R@1 0.8932 mAP 0.9073 mAP@R 0.8765 macroF1(1nn) 0.8423
+04:04:25 worker 2 gpu 0 START abl_aqpm_marginbrief_s2
+04:09:53 worker 1 gpu 1 END abl_aqpm_L3_s1 rc=0 TEST aqpm s1: R@1 0.8932 mAP 0.9250 mAP@R 0.8980 macroF1(1nn) 0.8357
+04:09:53 worker 1 gpu 1 START abl_aqpm_marginfixed_s2
+04:12:46 worker 0 gpu 0 END abl_aqpm_entangleonce_s1 rc=0 TEST aqpm s1: R@1 0.8956 mAP 0.9247 mAP@R 0.8985 macroF1(1nn) 0.8490
+04:12:46 worker 0 gpu 0 START abl_aqpm_q4_s2
+04:14:02 worker 3 gpu 1 END abl_qtriplet_q8_s1 rc=0 TEST qtriplet s1: R@1 0.5850 mAP 0.3271 mAP@R 0.1722 macroF1(1nn) 0.4915
+04:14:02 worker 3 gpu 1 START abl_aqpm_q8_s2
+04:14:51 worker 2 gpu 0 END abl_aqpm_marginbrief_s2 rc=0 TEST aqpm s2: R@1 0.9005 mAP 0.9223 mAP@R 0.8940 macroF1(1nn) 0.8566
+04:14:51 worker 2 gpu 0 START abl_aqpm_L1_s2
+04:21:00 worker 1 gpu 1 END abl_aqpm_marginfixed_s2 rc=0 TEST aqpm s2: R@1 0.9150 mAP 0.9310 mAP@R 0.9074 macroF1(1nn) 0.8762
+04:21:00 worker 1 gpu 1 START abl_aqpm_L3_s2
+04:22:54 worker 0 gpu 0 END abl_aqpm_q4_s2 rc=0 TEST aqpm s2: R@1 0.8956 mAP 0.9165 mAP@R 0.8924 macroF1(1nn) 0.8568
+04:22:54 worker 0 gpu 0 START abl_aqpm_entangleonce_s2
+04:24:33 worker 2 gpu 0 END abl_aqpm_L1_s2 rc=0 TEST aqpm s2: R@1 0.8981 mAP 0.9241 mAP@R 0.9009 macroF1(1nn) 0.8470
+04:24:33 worker 2 gpu 0 START abl_qtriplet_q8_s2
+04:25:21 worker 3 gpu 1 END abl_aqpm_q8_s2 rc=0 TEST aqpm s2: R@1 0.8981 mAP 0.9179 mAP@R 0.8956 macroF1(1nn) 0.8475
+04:25:21 worker 3: queue empty
+04:32:12 worker 1 gpu 1 END abl_aqpm_L3_s2 rc=0 TEST aqpm s2: R@1 0.8932 mAP 0.9134 mAP@R 0.8854 macroF1(1nn) 0.8480
+04:32:12 worker 1: queue empty
+04:33:39 worker 0 gpu 0 END abl_aqpm_entangleonce_s2 rc=0 TEST aqpm s2: R@1 0.8956 mAP 0.9106 mAP@R 0.8787 macroF1(1nn) 0.8440
+04:33:39 worker 0: queue empty
+04:34:39 worker 2 gpu 0 END abl_qtriplet_q8_s2 rc=0 TEST qtriplet s2: R@1 0.6845 mAP 0.3800 mAP@R 0.2371 macroF1(1nn) 0.6100
+04:34:39 worker 2: queue empty
