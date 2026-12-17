@@ -1,0 +1,39 @@
+main_b0_s0|--arm b0 --seed 0
+main_triplet_s0|--arm triplet --seed 0
+main_softmax_s0|--arm softmax --seed 0
+main_qtriplet_s0|--arm qtriplet --seed 0
+main_aqpm_s0|--arm aqpm --seed 0
+main_b0_s1|--arm b0 --seed 1
+main_triplet_s1|--arm triplet --seed 1
+main_softmax_s1|--arm softmax --seed 1
+main_qtriplet_s1|--arm qtriplet --seed 1
+main_aqpm_s1|--arm aqpm --seed 1
+main_b0_s2|--arm b0 --seed 2
+main_triplet_s2|--arm triplet --seed 2
+main_softmax_s2|--arm softmax --seed 2
+main_qtriplet_s2|--arm qtriplet --seed 2
+main_aqpm_s2|--arm aqpm --seed 2
+abl_aqpm_marginbrief_s0|--arm aqpm --margin-form brief --seed 0
+abl_aqpm_marginfixed_s0|--arm aqpm --margin-form fixed --seed 0
+abl_aqpm_q4_s0|--arm aqpm --q 4 --seed 0
+abl_aqpm_q8_s0|--arm aqpm --q 8 --seed 0
+abl_aqpm_L1_s0|--arm aqpm --L 1 --seed 0
+abl_aqpm_L3_s0|--arm aqpm --L 3 --seed 0
+abl_aqpm_entangleonce_s0|--arm aqpm --no-entangle-every --seed 0
+abl_qtriplet_q8_s0|--arm qtriplet --q 8 --seed 0
+abl_aqpm_marginbrief_s1|--arm aqpm --margin-form brief --seed 1
+abl_aqpm_marginfixed_s1|--arm aqpm --margin-form fixed --seed 1
+abl_aqpm_q4_s1|--arm aqpm --q 4 --seed 1
+abl_aqpm_q8_s1|--arm aqpm --q 8 --seed 1
+abl_aqpm_L1_s1|--arm aqpm --L 1 --seed 1
+abl_aqpm_L3_s1|--arm aqpm --L 3 --seed 1
+abl_aqpm_entangleonce_s1|--arm aqpm --no-entangle-every --seed 1
+abl_qtriplet_q8_s1|--arm qtriplet --q 8 --seed 1
+abl_aqpm_marginbrief_s2|--arm aqpm --margin-form brief --seed 2
+abl_aqpm_marginfixed_s2|--arm aqpm --margin-form fixed --seed 2
+abl_aqpm_q4_s2|--arm aqpm --q 4 --seed 2
+abl_aqpm_q8_s2|--arm aqpm --q 8 --seed 2
+abl_aqpm_L1_s2|--arm aqpm --L 1 --seed 2
+abl_aqpm_L3_s2|--arm aqpm --L 3 --seed 2
+abl_aqpm_entangleonce_s2|--arm aqpm --no-entangle-every --seed 2
+abl_qtriplet_q8_s2|--arm qtriplet --q 8 --seed 2

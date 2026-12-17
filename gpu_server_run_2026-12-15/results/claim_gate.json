@@ -1,0 +1,9 @@
+{
+ "advantage_claim_licensed": false,
+ "best_quantum_arm": "main_aqpm",
+ "best_classical_arm": "main_triplet",
+ "blocking_reasons": [
+  "Metric dimensionality differs: q=6 (state 2^6=64) (quantum) vs 32-D cosine (classical).",
+  "Quantum mAP lower bound (0.9073) is not above the classical upper bound (0.9358)."
+ ]
+}
